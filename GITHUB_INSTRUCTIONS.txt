@@ -1,0 +1,151 @@
+# 📋 GITHUB PE PROJECT KAISE DAALE — Step by Step Guide
+
+## ✅ PEHLE YE CHEEZEIN CHAHIYE:
+- GitHub account (github.com pe free mein bana sakte ho)
+- Git software (git-scm.com se download karo)
+
+---
+
+## 🔥 STEP 1: Git Install Karo (Agar pehle se nahi hai)
+
+1. Browser mein kholo: https://git-scm.com/downloads
+2. "Download for Windows" pe click karo
+3. Download hone ke baad .exe file run karo
+4. Sab kuch "Next > Next > Install" karte jao (default settings theek hai)
+5. Install hone ke baad PC restart karo
+
+### Check karo ki install hua ya nahi:
+- Windows key + R dabaao → "cmd" type karo → Enter
+- Ye command type karo:
+  git --version
+- Agar version number aaye (jaise: git version 2.43.0) toh install ho gaya ✅
+
+---
+
+## 🔥 STEP 2: GitHub Pe New Repository Banao
+
+1. Browser mein kholo: https://github.com
+2. Apne account mein login karo
+3. Upar right corner mein "+" icon pe click karo
+4. "New repository" select karo
+5. Repository name daalo: taskflow-app
+6. Description daalo: Task Management App built with HTML, CSS, JavaScript, React and Angular
+7. "Public" select karo (free mein)
+8. ✅ "Add a README file" ke checkbox ko UNCHECK karo (kyunki humara apna README hai)
+9. "Create repository" button pe click karo
+10. Ab ek page aayega — upar green "Code" button ke neeche ek URL hogi jaise:
+    https://github.com/TUMHARA_USERNAME/taskflow-app.git
+    
+    ⚠️ Ye URL copy karke rakh lo! Aage kaam aayegi.
+
+---
+
+## 🔥 STEP 3: Git Ko Setup Karo (Sirf pehli baar)
+
+Command Prompt (CMD) ya Git Bash kholo aur ye commands ek-ek karke run karo:
+
+    git config --global user.name "Tumhara Naam"
+    git config --global user.email "tumhara@email.com"
+
+Note: Apna actual naam aur email daalo (GitHub wala email use karo)
+
+---
+
+## 🔥 STEP 4: Project Folder Mein Jao
+
+CMD mein likho jahaan tumne project save kiya hai:
+
+    cd Desktop\taskflow-app
+
+Ya agar alag jagah hai:
+    cd C:\Users\TUMHARA_USERNAME\Downloads\taskflow-app
+
+---
+
+## 🔥 STEP 5: Git Initialize Karo
+
+    git init
+
+Output aayega: Initialized empty Git repository
+
+---
+
+## 🔥 STEP 6: Saari Files Add Karo
+
+    git add .
+
+(Dot ka matlab: saari files add karo)
+
+---
+
+## 🔥 STEP 7: First Commit Banao
+
+    git commit -m "Initial commit: TaskFlow Task Management App with HTML, CSS, JS, React, Angular"
+
+---
+
+## 🔥 STEP 8: GitHub Repository Se Connect Karo
+
+Yahan TUMHARA_USERNAME ki jagah apna actual GitHub username daalo:
+
+    git remote add origin https://github.com/TUMHARA_USERNAME/taskflow-app.git
+
+---
+
+## 🔥 STEP 9: Code GitHub Pe Push Karo
+
+    git branch -M main
+    git push -u origin main
+
+Pehli baar push karte time:
+- GitHub username maangega → daalo
+- Password maangega → GitHub password daalo
+  (Note: Agar password nahi maang raha toh "Personal Access Token" banana padega — Step 10 dekho)
+
+---
+
+## 🔥 STEP 10: Agar Password Ki Jagah Token Maange
+
+1. GitHub.com pe jao → Right top corner mein profile picture click karo
+2. "Settings" pe jao
+3. Left mein neeche "Developer settings" pe click karo
+4. "Personal access tokens" → "Tokens (classic)" pe click karo
+5. "Generate new token" → "Generate new token (classic)"
+6. Note mein likho: taskflow-token
+7. Expiration: 90 days
+8. Checkboxes mein: ✅ repo wala tick karo
+9. Neeche "Generate token" pe click karo
+10. Jo token aaye (ghpo_...) use copy karo — SIRF EK BAAR DIKHEGA!
+11. Push karte time password ki jagah ye token paste karo
+
+---
+
+## ✅ DONE! Ab Check Karo
+
+Browser mein kholo:
+    https://github.com/TUMHARA_USERNAME/taskflow-app
+
+Tumhara project live hoga! 🎉
+
+---
+
+## 📌 YE LINK FORM MEIN DAALENGE
+
+GitHub link jo form mein fill karni hai:
+    https://github.com/TUMHARA_USERNAME/taskflow-app
+
+---
+
+## ❓ Common Problems & Solutions
+
+Problem: 'git' is not recognized
+Solution: Git dobara install karo aur CMD restart karo
+
+Problem: remote origin already exists
+Solution: git remote remove origin → phir Step 8 dobara karo
+
+Problem: Permission denied
+Solution: Username/password sahi daalo ya token use karo (Step 10)
+
+Problem: src refspec main does not match any
+Solution: git add . → git commit -m "first commit" → phir push karo
